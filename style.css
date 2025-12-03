@@ -1,0 +1,37 @@
+#container {
+  width: 800px;
+  margin: 160px auto 0px auto;
+}
+
+#words_container {
+  margin: 0px auto 20px auto;
+}
+
+#words {
+  font-size: 16pt;
+}
+
+#entry_box {
+  width: 100%;
+  font-size: 20pt;
+}
+
+#new_quote {
+  font-size: 20pt;
+  margin: 0px auto;
+  display: none;
+}
+
+#stats {
+  margin: 20px auto;
+  text-align: center;
+}
+
+#stats td {
+  width: 75px;
+}
+
+.active {
+  background: #d6ffd6;
+}
+
